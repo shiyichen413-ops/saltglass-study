@@ -1,5 +1,6 @@
 // The Saltglass Study — boot, main loop, restart. One room, three locks,
-// a nine-step puzzle chain, and every clue hidden in plain sight.
+// a twelve-step puzzle chain, and every clue hidden in plain sight.
+// The tide timer only rises while the study is being played, never on the title.
 import { createState } from './state.js';
 import { draw } from './render.js';
 import { attachInput } from './input.js';
@@ -45,5 +46,5 @@ function frame(nowMs) {
 }
 requestAnimationFrame(frame);
 
-// Exposed for local play-testing and screenshot staging checks.
+// Exposed for local play-testing and screenshot staging checks; harmless in play.
 window.__saltglass = s;
